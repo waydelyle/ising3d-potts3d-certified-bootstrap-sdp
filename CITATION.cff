@@ -1,0 +1,193 @@
+cff-version: 1.2.0
+message: Please cite this software and its accompanying report when using these certificates.
+type: software
+title: Certified lattice-bootstrap SDP bounds for the 3D Ising and three-state Potts models
+authors:
+  - family-names: Lyle
+    given-names: Wayde
+    affiliation: Independent (Isle of Man)
+    orcid: https://orcid.org/0009-0002-3379-4540
+license: MIT
+references:
+  - type: article
+    authors:
+      - family-names: Cho
+        given-names: Minjae
+      - family-names: Gabai
+        given-names: Barak
+      - family-names: Lin
+        given-names: Ying-Hsuan
+      - family-names: Rodriguez
+        given-names: Victor A.
+      - family-names: Sandor
+        given-names: Joshua
+      - family-names: Yin
+        given-names: Xi
+    title: Bootstrapping the Ising Model on the Lattice
+    year: 2022
+    url: https://arxiv.org/abs/2206.12538
+  - type: article
+    authors:
+      - family-names: Li
+        given-names: Zhijin
+      - family-names: Zhou
+        given-names: Shutong
+    title: Bootstrapping the Abelian Lattice Gauge Theories
+    year: 2024
+    url: https://arxiv.org/abs/2404.17071
+  - type: article
+    authors:
+      - family-names: Cho
+        given-names: Minjae
+      - family-names: Sun
+        given-names: Xin
+    title: Bootstrap, Markov Chain Monte Carlo, and LP/SDP Hierarchy for the Lattice Ising Model
+    year: 2023
+    url: https://arxiv.org/abs/2309.01016
+  - type: article
+    authors:
+      - family-names: Lawrence
+        given-names: Scott
+    title: Bootstrapping Lattice Vacua
+    year: 2021
+    url: https://arxiv.org/abs/2111.13007
+  - type: article
+    authors:
+      - family-names: Kazakov
+        given-names: Vladimir
+      - family-names: Zheng
+        given-names: Zechuan
+    title: Bootstrap for Lattice Yang-Mills theory
+    year: 2022
+    url: https://arxiv.org/abs/2203.11360
+  - type: article
+    authors:
+      - family-names: Kazakov
+        given-names: Vladimir
+      - family-names: Zheng
+        given-names: Zechuan
+    title: Bootstrap for Finite N Lattice Yang-Mills Theory
+    year: 2024
+    url: https://arxiv.org/abs/2404.16925
+  - type: article
+    authors:
+      - family-names: Ferrenberg
+        given-names: Alan M.
+      - family-names: Xu
+        given-names: Jiahao
+      - family-names: Landau
+        given-names: David P.
+    title: Pushing the Limits of Monte Carlo Simulations for the 3d Ising Model
+    year: 2018
+    url: https://arxiv.org/abs/1806.03558
+  - type: article
+    authors:
+      - family-names: Janke
+        given-names: Wolfhard
+      - family-names: Villanova
+        given-names: Ramon
+    title: Three-dimensional 3-state Potts model revisited with new techniques
+    year: 1997
+    doi: 10.1016/s0550-3213(96)00710-9
+  - type: article
+    authors:
+      - family-names: Bazavov
+        given-names: Alexei
+      - family-names: Berg
+        given-names: Bernd A.
+      - family-names: Dubey
+        given-names: Santosh
+    title: Phase Transition Properties of 3D Potts Models
+    year: 2008
+    url: https://arxiv.org/abs/0804.1402
+  - type: article
+    authors:
+      - family-names: Qiu
+        given-names: Zhongpu
+    title: Upper and lower bounds for the critical point of the three-dimensional Ising model
+    year: 2026
+    url: https://arxiv.org/abs/2611.31872
+  - type: article
+    authors:
+      - family-names: Hübner
+        given-names: K.
+    title: Two finite certificates for the critical coupling of the simple-cubic Ising model
+    year: 2026
+    url: https://hexagonmath.org/2612.04854v1
+  - type: article
+    authors:
+      - family-names: Wang
+        given-names: Hanyong
+    title: Bounds for the cubic Ising critical coupling and radial bootstrap certificates in three dimensions
+    year: 2026
+    doi: 10.5281/zenodo.25156816
+  - type: article
+    authors:
+      - family-names: Li
+        given-names: Jinzheng
+      - family-names: Li
+        given-names: Yuqi
+      - family-names: Qi
+        given-names: Yidi
+      - family-names: Sun
+        given-names: Hao-Yu
+    title: 'An exact solution to the three-dimensional Ising model: the arithmetic construction'
+    year: 2026
+    url: https://arxiv.org/abs/2612.31314
+  - type: article
+    authors:
+      - family-names: Hübner
+        given-names: K.
+    title: Uniform absolute convergence of high-field expansions for cubic Ising spin correlations
+    year: 2026
+    url: https://hexagonmath.org/2612.05622v1
+  - type: article
+    authors:
+      - family-names: Berenstein
+        given-names: David
+      - family-names: Hulsey
+        given-names: George
+      - family-names: Lloyd
+        given-names: P. N. Thomas
+    title: Numerical exploration of the bootstrap in spin chain models
+    year: 2024
+    url: https://arxiv.org/abs/2406.17844
+  - type: article
+    authors:
+      - family-names: Berenstein
+        given-names: David
+      - family-names: Lloyd
+        given-names: P. N. Thomas
+    title: Successes and challenges of using Semidefinite Programming for the study of Spin Chain Hamiltonians
+    year: 2026
+    url: https://arxiv.org/abs/2606.02013
+  - type: data
+    authors:
+      - family-names: Lyle
+        given-names: Wayde
+    title: Kappa-Free Exact-Rational Dual SDP Bounds for the Large-N Bosonic D-Matrix Yang-Mills (IKKT) Integral (D = 6
+      to 10)
+    year: 2026
+    doi: 10.5281/zenodo.25777583
+  - type: data
+    authors:
+      - family-names: Lyle
+        given-names: Wayde
+    title: Dual-Certified L_max = 14 Bootstrap Interval-Width Records for the Large-N Bosonic D-Matrix Yang-Mills (IKKT)
+      Integral (D = 6 to 10)
+    year: 2026
+    doi: 10.5281/zenodo.25772645
+  - type: article
+    authors:
+      - family-names: Onsager
+        given-names: Lars
+    title: Crystal Statistics. I. A Two-Dimensional Model with an Order-Disorder Transition
+    year: 1944
+    doi: 10.1103/physrev.65.117
+  - type: article
+    authors:
+      - family-names: Yang
+        given-names: C. N.
+    title: The Spontaneous Magnetization of a Two-Dimensional Ising Model
+    year: 1952
+    doi: 10.1103/physrev.85.808

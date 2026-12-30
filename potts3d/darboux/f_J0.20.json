@@ -1,0 +1,88 @@
+{
+ "type": "free_energy_darboux",
+ "model": "potts3d",
+ "grid": [
+  {
+   "J": "1/80",
+   "lower_cert": "J0.0125_mnn_lower.json",
+   "upper_cert": "J0.0125_mnn_upper.json"
+  },
+  {
+   "J": "1/40",
+   "lower_cert": "J0.0250_mnn_lower.json",
+   "upper_cert": "J0.0250_mnn_upper.json"
+  },
+  {
+   "J": "3/80",
+   "lower_cert": "J0.0375_mnn_lower.json",
+   "upper_cert": "J0.0375_mnn_upper.json"
+  },
+  {
+   "J": "1/20",
+   "lower_cert": "J0.05_mnn_lower.json",
+   "upper_cert": "J0.05_mnn_upper.json"
+  },
+  {
+   "J": "1/16",
+   "lower_cert": "J0.0625_mnn_lower.json",
+   "upper_cert": "J0.0625_mnn_upper.json"
+  },
+  {
+   "J": "3/40",
+   "lower_cert": "J0.0750_mnn_lower.json",
+   "upper_cert": "J0.0750_mnn_upper.json"
+  },
+  {
+   "J": "7/80",
+   "lower_cert": "J0.0875_mnn_lower.json",
+   "upper_cert": "J0.0875_mnn_upper.json"
+  },
+  {
+   "J": "1/10",
+   "lower_cert": "J0.10_mnn_lower.json",
+   "upper_cert": "J0.10_mnn_upper.json"
+  },
+  {
+   "J": "9/80",
+   "lower_cert": "J0.1125_mnn_lower.json",
+   "upper_cert": "J0.1125_mnn_upper.json"
+  },
+  {
+   "J": "1/8",
+   "lower_cert": "J0.1250_mnn_lower.json",
+   "upper_cert": "J0.1250_mnn_upper.json"
+  },
+  {
+   "J": "11/80",
+   "lower_cert": "J0.1375_mnn_lower.json",
+   "upper_cert": "J0.1375_mnn_upper.json"
+  },
+  {
+   "J": "3/20",
+   "lower_cert": "J0.15_mnn_lower.json",
+   "upper_cert": "J0.15_mnn_upper.json"
+  },
+  {
+   "J": "13/80",
+   "lower_cert": "J0.1625_mnn_lower.json",
+   "upper_cert": "J0.1625_mnn_upper.json"
+  },
+  {
+   "J": "7/40",
+   "lower_cert": "J0.1750_mnn_lower.json",
+   "upper_cert": "J0.1750_mnn_upper.json"
+  },
+  {
+   "J": "3/16",
+   "lower_cert": "J0.1875_mnn_lower.json",
+   "upper_cert": "J0.1875_mnn_upper.json"
+  },
+  {
+   "J": "1/5",
+   "lower_cert": "J0.20_mnn_lower.json",
+   "upper_cert": "J0.20_mnn_upper.json"
+  }
+ ],
+ "claimed_f_lower": "1.311486562",
+ "claimed_f_upper": "1.313247508"
+}

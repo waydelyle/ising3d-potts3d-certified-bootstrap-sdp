@@ -1,0 +1,16 @@
+point,target,parameter,exact,lower,upper,width,lower_basis,upper_basis,lower_cert,upper_cert
+J20,nnn,J,1/5,0.12447534667,0.12505356845,0.00057822178,full,full,certs/full_J20_nnn_lower.json.xz,certs/full_J20_nnn_upper.json.xz
+J20,diag,J,1/5,0.08030494644,0.08095729067,0.00065234423,full,full,certs/full_J20_diag_lower.json.xz,certs/full_J20_diag_upper.json.xz
+J20,plaq,J,1/5,0.11226957323,0.11253647138,0.00026689815,full,full,certs/full_J20_plaq_lower.json.xz,certs/full_J20_plaq_upper.json.xz
+J22,nnn,J,11/50,0.18931328873,0.24834170174,0.05902841301,full,full,certs/full_J22_nnn_lower.json.xz,certs/full_J22_nnn_upper.json.xz
+J22,diag,J,11/50,0.14256899228,0.20929808022,0.06672908794,full,full,certs/full_J22_diag_lower.json.xz,certs/full_J22_diag_upper.json.xz
+J22,plaq,J,11/50,0.16295383779,0.19717854331,0.03422470552,full,full,certs/full_J22_plaq_lower.json.xz,certs/full_J22_plaq_upper.json.xz
+Jstar,nnn,J,1108273/5000000,0.19858073809,0.27229863968,0.07371790159,full,full,certs/full_Jc_nnn_lower.json.xz,certs/full_Jc_nnn_upper.json.xz
+Jstar,diag,J,1108273/5000000,0.15208855774,0.23536717132,0.08327861358,full,full,certs/full_Jc_diag_lower.json.xz,certs/full_Jc_diag_upper.json.xz
+Jstar,plaq,J,1108273/5000000,0.16981916678,0.21312719366,0.04330802688,full,full,certs/full_Jc_plaq_lower.json.xz,certs/full_Jc_plaq_upper.json.xz
+J25,nnn,J,1/4,0.49229112383,0.59005954397,0.09776842014,full,full,certs/full_J25_nnn_lower.json.xz,certs/full_J25_nnn_upper.json.xz
+J25,diag,J,1/4,0.46746961489,0.57742791666,0.10995830177,full,full,certs/full_J25_diag_lower.json.xz,certs/full_J25_diag_upper.json.xz
+J25,plaq,J,1/4,0.39660850210,0.46415260938,0.06754410728,full,full,certs/full_J25_plaq_lower.json.xz,certs/full_J25_plaq_upper.json.xz
+J30,nnn,J,3/10,0.82212859820,0.82629811054,0.00416951234,full,full,certs/full_J30_nnn_lower.json.xz,certs/full_J30_nnn_upper.json.xz
+J30,diag,J,3/10,0.81927129388,0.82399033126,0.00471903738,full,full,certs/full_J30_diag_lower.json.xz,certs/full_J30_diag_upper.json.xz
+J30,plaq,J,3/10,0.72364797291,0.72696651184,0.00331853893,full,full,certs/full_J30_plaq_lower.json.xz,certs/full_J30_plaq_upper.json.xz

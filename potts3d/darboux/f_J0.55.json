@@ -1,0 +1,228 @@
+{
+ "type": "free_energy_darboux",
+ "model": "potts3d",
+ "grid": [
+  {
+   "J": "1/80",
+   "lower_cert": "J0.0125_mnn_lower.json",
+   "upper_cert": "J0.0125_mnn_upper.json"
+  },
+  {
+   "J": "1/40",
+   "lower_cert": "J0.0250_mnn_lower.json",
+   "upper_cert": "J0.0250_mnn_upper.json"
+  },
+  {
+   "J": "3/80",
+   "lower_cert": "J0.0375_mnn_lower.json",
+   "upper_cert": "J0.0375_mnn_upper.json"
+  },
+  {
+   "J": "1/20",
+   "lower_cert": "J0.05_mnn_lower.json",
+   "upper_cert": "J0.05_mnn_upper.json"
+  },
+  {
+   "J": "1/16",
+   "lower_cert": "J0.0625_mnn_lower.json",
+   "upper_cert": "J0.0625_mnn_upper.json"
+  },
+  {
+   "J": "3/40",
+   "lower_cert": "J0.0750_mnn_lower.json",
+   "upper_cert": "J0.0750_mnn_upper.json"
+  },
+  {
+   "J": "7/80",
+   "lower_cert": "J0.0875_mnn_lower.json",
+   "upper_cert": "J0.0875_mnn_upper.json"
+  },
+  {
+   "J": "1/10",
+   "lower_cert": "J0.10_mnn_lower.json",
+   "upper_cert": "J0.10_mnn_upper.json"
+  },
+  {
+   "J": "9/80",
+   "lower_cert": "J0.1125_mnn_lower.json",
+   "upper_cert": "J0.1125_mnn_upper.json"
+  },
+  {
+   "J": "1/8",
+   "lower_cert": "J0.1250_mnn_lower.json",
+   "upper_cert": "J0.1250_mnn_upper.json"
+  },
+  {
+   "J": "11/80",
+   "lower_cert": "J0.1375_mnn_lower.json",
+   "upper_cert": "J0.1375_mnn_upper.json"
+  },
+  {
+   "J": "3/20",
+   "lower_cert": "J0.15_mnn_lower.json",
+   "upper_cert": "J0.15_mnn_upper.json"
+  },
+  {
+   "J": "13/80",
+   "lower_cert": "J0.1625_mnn_lower.json",
+   "upper_cert": "J0.1625_mnn_upper.json"
+  },
+  {
+   "J": "7/40",
+   "lower_cert": "J0.1750_mnn_lower.json",
+   "upper_cert": "J0.1750_mnn_upper.json"
+  },
+  {
+   "J": "3/16",
+   "lower_cert": "J0.1875_mnn_lower.json",
+   "upper_cert": "J0.1875_mnn_upper.json"
+  },
+  {
+   "J": "1/5",
+   "lower_cert": "J0.20_mnn_lower.json",
+   "upper_cert": "J0.20_mnn_upper.json"
+  },
+  {
+   "J": "17/80",
+   "lower_cert": "J0.2125_mnn_lower.json",
+   "upper_cert": "J0.2125_mnn_upper.json"
+  },
+  {
+   "J": "9/40",
+   "lower_cert": "J0.2250_mnn_lower.json",
+   "upper_cert": "J0.2250_mnn_upper.json"
+  },
+  {
+   "J": "19/80",
+   "lower_cert": "J0.2375_mnn_lower.json",
+   "upper_cert": "J0.2375_mnn_upper.json"
+  },
+  {
+   "J": "1/4",
+   "lower_cert": "J0.25_mnn_lower.json",
+   "upper_cert": "J0.25_mnn_upper.json"
+  },
+  {
+   "J": "21/80",
+   "lower_cert": "J0.2625_mnn_lower.json",
+   "upper_cert": "J0.2625_mnn_upper.json"
+  },
+  {
+   "J": "11/40",
+   "lower_cert": "J0.2750_mnn_lower.json",
+   "upper_cert": "J0.2750_mnn_upper.json"
+  },
+  {
+   "J": "23/80",
+   "lower_cert": "J0.2875_mnn_lower.json",
+   "upper_cert": "J0.2875_mnn_upper.json"
+  },
+  {
+   "J": "3/10",
+   "lower_cert": "J0.30_mnn_lower.json",
+   "upper_cert": "J0.30_mnn_upper.json"
+  },
+  {
+   "J": "5/16",
+   "lower_cert": "J0.3125_mnn_lower.json",
+   "upper_cert": "J0.3125_mnn_upper.json"
+  },
+  {
+   "J": "13/40",
+   "lower_cert": "J0.3250_mnn_lower.json",
+   "upper_cert": "J0.3250_mnn_upper.json"
+  },
+  {
+   "J": "27/80",
+   "lower_cert": "J0.3375_mnn_lower.json",
+   "upper_cert": "J0.3375_mnn_upper.json"
+  },
+  {
+   "J": "7/20",
+   "lower_cert": "J0.35_mnn_lower.json",
+   "upper_cert": "J0.35_mnn_upper.json"
+  },
+  {
+   "J": "29/80",
+   "lower_cert": "J0.3625_mnn_lower.json",
+   "upper_cert": "J0.3625_mnn_upper.json"
+  },
+  {
+   "J": "3/8",
+   "lower_cert": "J0.3750_mnn_lower.json",
+   "upper_cert": "J0.3750_mnn_upper.json"
+  },
+  {
+   "J": "31/80",
+   "lower_cert": "J0.3875_mnn_lower.json",
+   "upper_cert": "J0.3875_mnn_upper.json"
+  },
+  {
+   "J": "2/5",
+   "lower_cert": "J0.40_mnn_lower.json",
+   "upper_cert": "J0.40_mnn_upper.json"
+  },
+  {
+   "J": "33/80",
+   "lower_cert": "J0.4125_mnn_lower.json",
+   "upper_cert": "J0.4125_mnn_upper.json"
+  },
+  {
+   "J": "17/40",
+   "lower_cert": "J0.4250_mnn_lower.json",
+   "upper_cert": "J0.4250_mnn_upper.json"
+  },
+  {
+   "J": "7/16",
+   "lower_cert": "J0.4375_mnn_lower.json",
+   "upper_cert": "J0.4375_mnn_upper.json"
+  },
+  {
+   "J": "9/20",
+   "lower_cert": "J0.45_mnn_lower.json",
+   "upper_cert": "J0.45_mnn_upper.json"
+  },
+  {
+   "J": "37/80",
+   "lower_cert": "J0.4625_mnn_lower.json",
+   "upper_cert": "J0.4625_mnn_upper.json"
+  },
+  {
+   "J": "19/40",
+   "lower_cert": "J0.4750_mnn_lower.json",
+   "upper_cert": "J0.4750_mnn_upper.json"
+  },
+  {
+   "J": "39/80",
+   "lower_cert": "J0.4875_mnn_lower.json",
+   "upper_cert": "J0.4875_mnn_upper.json"
+  },
+  {
+   "J": "1/2",
+   "lower_cert": "J0.50_mnn_lower.json",
+   "upper_cert": "J0.50_mnn_upper.json"
+  },
+  {
+   "J": "41/80",
+   "lower_cert": "J0.5125_mnn_lower.json",
+   "upper_cert": "J0.5125_mnn_upper.json"
+  },
+  {
+   "J": "21/40",
+   "lower_cert": "J0.525_mnn_lower.json",
+   "upper_cert": "J0.525_mnn_upper.json"
+  },
+  {
+   "J": "43/80",
+   "lower_cert": "J0.5375_mnn_lower.json",
+   "upper_cert": "J0.5375_mnn_upper.json"
+  },
+  {
+   "J": "11/20",
+   "lower_cert": "J0.55_mnn_lower.json",
+   "upper_cert": "J0.55_mnn_upper.json"
+  }
+ ],
+ "claimed_f_lower": "1.764467476",
+ "claimed_f_upper": "1.782677663"
+}
